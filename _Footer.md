@@ -1,0 +1,1 @@
+&copy; Val Laboratory Corporation

@@ -1,0 +1,168 @@
+# WebAPI Document - GUIソリューション - リファレンス
+
+## 経路表示パーツ
+
+ * **構築**
+
+ | 書式 | 解説 |
+ | ---- | ---- |
+ | expGuiCourse(container) | container の中に経路表示に必要な HTMLElement を生成します。<br>var resultApp = new expGuiCourse(document.getElementById("result")); |
+
+ * **関数**
+
+ | 書式 | 戻り値 | 解説 |
+ | ---- | ------ | ---- |
+ | dispCourse() | なし | 経路表示パーツを表示します |
+ | search(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | 探索文字列で経路探索を行います |
+ | search(searchInterface [, listener ]) | なし | 探索オブジェクトで経路探索を行います |
+ | changeCourse(no [, listener ]) | なし | 指定した探索結果に変更します |
+ | getSerializeData() | string | 表示されている経路のシリアライズデータを取得します |
+ | getSerializeDataAll() | string | 全経路のシリアライズデータをカンマ区切りで取得します |
+ | getTeiki() | string | 定期控除に利用できる文字列を取得します |
+ | getNikukanteikiIndex() | string | 定期割り当て用経路が二区間定期の場合、その状態を表すindexを返します。 |
+ | getVehicleIndex() | string | 定期の車両の状態を表すindexを返します。 |
+ | getLineObject(int) | object | 二区間定期、もしくは、定期車両のindexを指定し、定期状態オブジェクトを取得します |
+ | getResult() | object | 表示されている経路オブジェクトを取得します |
+ | getResultAll() | object | 探索結果すべての経路オブジェクトを取得します |
+ | getResultString() | string | 表示されている経路のJSONデータを取得します |
+ | getResultStringAll() | string | 全経路のJSONデータを取得します |
+ | setResult(JSON) | なし | 指定したJSONデータを経路に展開します |
+ | setSerializeData(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | シリアライズデータを経路に復元します |
+ | getDepartureDate() | string | 表示されている経路の出発日時を取得します |
+ | getArrivalDate() | string | 表示されている経路の到着日時を取得します |
+ | getPointList() | string | 利用地点リストを取得します |
+ | getPointObject(int) | object | 地点番号を指定し、地点オブジェクトを取得します |
+ | getLineList() | string | 利用区間リストを取得します |
+ | getLineObject(int) | object | 区間番号を指定し、区間オブジェクトを取得します |
+ | getResultCount() | int | 表示された探索結果数を取得します |
+ | getPrice([定数](html5_reference_Value):運賃種別) | int | 金額を取得します
+ | getFarePrice([定数](html5_reference_Value):運賃種別) | int | 運賃を取得します |
+ | getChargePrice([定数](html5_reference_Value):運賃種別) | int | 特急券等の特別料金を取得します |
+ | getTeikiPrice([定数](html5_reference_Value):定期券種別) | int | 定期代を取得します |
+ | checkBestCourse([定数](html5_reference_Value):ソート種別) | boolean | 表示された経路が最良であるかを返します |
+ | checkWithTeiki([定数](html5_reference_Value):定期券種別) | boolean | 表示された経路で定期控除が行われているかを返します |
+ | createSearchInterface() | object | 探索オブジェクトを作成します |
+ | courseEdit(string [, listener ]) | なし | 表示されている経路の入れ替えを行います |
+ | menu(string, listener [, mask]) | object | メニューオブジェクトを作成します |
+ | addLineMenu(menu) | なし | 路線メニューを追加します |
+ | addPointMenu(menu) | なし | 駅メニューを追加します |
+ | setConfigure(name, value) | なし | 環境設定変更を行います |
+
+ * **searchInterface**
+
+ | 書式 | 解説 |
+ | ---- | ---- |
+ | setViaList(string) | 駅コードや座標などのリスト設定 |
+ | getViaList() | ViaList設定値取得 |
+ | setFixedRailList(string) | 固定路線の名称リスト設定 |
+ | getFixedRailList() | FixedRailList設定値取得 |
+ | setFixedRailDirectionList(string) | 固定路線の方向リスト設定 |
+ | getFixedRailDirectionList() | FixedRailDirectionList設定値取得 |
+ | setDate(int) | 探索日付(YYYYMMDD)設定 |
+ | getDate() | Date設定値取得 |
+ | setTime(int) | 探索時刻(HHMM)設定 |
+ | getTime() | Time設定値取得 |
+ | setSearchType(string) | 探索種別設定 |
+ | getSearchType() | SearchType設定値取得 |
+ | setSort(string) | ソート種別設定 |
+ | getSort() | Sort設定値取得 |
+ | setAnswerCount(int) | 最大回答数設定 |
+ | getAnswerCount() | AnswerCount設定値取得 |
+ | setSearchCount(int) | 最大探索数設定 |
+ | getSearchCount() | SearchCount設定値取得 |
+ | setConditionDetail(string) | 詳細探索条件データ設定 |
+ | getConditionDetail() | ConditionDetail設定値取得 |
+ | setCorporationBind(string) | 固定会社名設定 |
+ | getCorporationBind() | CorporationBind設定値取得 |
+ | setInterruptCorporationList(string) | 不通会社リスト設定 |
+ | getInterruptCorporationList() | InterruptCorporationList設定値取得 |
+ | setInterruptRailList(string) | 不通路線リスト設定 |
+ | getInterruptRailList() | InterruptRailList設定値取得 |
+ | setResultDetail(string) | 結果に詳細情報の付加設定 |
+ | getResultDetail() | ResultDetail設定値取得 |
+ | setAssignRoute(string) | 定期割り当て用経路文字列設定 |
+ | getAssignRoute() | AssignRoute設定値取得 |
+ | setAssignDetailRoute(string) | 定期割り当て用詳細経路文字列設定 |
+ | getAssignDetailRoute() | AssignDetailRoute設定値取得 |
+ | setAssignNikukanteikiIndex(string) | 定期割り当て用二区間定期の設定 |
+ | getAssignNikukanteikiIndex() | assignNikukanteikiIndex設定値取得 |
+ | setCoupon(string) | 割り当て回数券詳細名称設定 |
+ | getCoupon() | Coupon設定値取得 |
+ | setPriceType(string) | 運賃種別設定 |
+ | getPriceType() | PriceType設定値取得 |
+
+ * **地点オブジェクト**
+
+ | メンバー名 | 解説 |
+ | ---------- | ---- |
+ | code | 駅コード（Read Only） |
+ | name | 名称（Read Only） |
+ | yomi | 読みかな（Read Only） |
+ | type | 交通種別（Read Only） |
+ | type_detail | より詳細な交通種別（Read Only） |
+ | lati | 緯度 (度.分.秒.100分の1秒)（Read Only） |
+ | lati_d | 緯度 (度)（Read Only） |
+ | longi | 経度 (度.分.秒.100分の1秒)（Read Only） |
+ | longi_d | 経度 (度)（Read Only） |
+ | gcs | 測地系（Read Only） |
+ | kenCode | 都道府県コード（Read Only） |
+
+ ※地点オブジェクトはgetPointObjectの戻り値でのみ定義されます。
+
+ * **区間オブジェクト**
+
+ | メンバー名 | 解説 |
+ | ---------- | ---- |
+ | name | 名称（Read Only） |
+ | abbreviation | 略称（Read Only） |
+ | type | 交通種別（Read Only） |
+ | type_detail | より詳細な交通種別（Read Only） |
+ | number | 番号(号、便など)を表す要素（Read Only） |
+ | color | 色を表す要素（Read Only） |
+ | departureTime | 出発時刻（Read Only） |
+ | arrivalTime | 到着時刻（Read Only） |
+ | corporation | 運行会社（Read Only） |
+ | track | 軌道種別（Read Only） |
+
+ ※区間オブジェクトはgetLineObjectの戻り値でのみ定義されます。
+
+ * **定期状態オブジェクト**
+
+ | メンバー名 | 解説 |
+ | ---------- | ---- |
+ | name | 名称（Read Only） |
+ | type | 種別（Read Only） |
+ | kind | 状態の種類（Read Only） |
+ | comment | コメント文字列（Read Only） |
+
+ ※定期状態オブジェクトはgetPassStatusObjectの戻り値でのみ定義されます。
+
+ * **環境設定**
+
+ | パラメータ名 | 内容 | デフォルト値 |
+ | ------------ | ---- | ------------ |
+ | PriceChange | 座席種別を変更できるかどうかを設定します | true<br>(有効) |
+ | PriceChangeRefresh | 座席種別変更時にリクエストするかどうかを設定します | false<br>(無効) |
+ | AssignDia | 前後のダイヤ割り当てを利用するかどうか設定します | false<br>(無効) |
+ | CourseList | 経路一覧を表示するかどうかを設定します | false<br>(無効) |
+ | window | 経路をポップアップ表示するかどうかを設定します | false<br>(無効) |
+
+ * **イベント**
+
+ | 書式 | 解説 |
+ | ---- | ---- |
+ | change | 経路の切り替えが行われた際にコールされます |
+ | close | 経路を閉じた際にコールされます |
+ | select | 経路を確定した際にコールされます |
+
+## 全パーツ共通の環境設定
+
+ * **環境設定**
+
+ | パラメータ名 | 引数 | 説明 |
+ | ------------ | ---- | ---- |
+ | apiURL | 文字列(URL) | APIのURLを指定します |
+ | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します |
+ | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます |
+
+ ※端末種別の指定は指定した端末以外を制限するものではありません。

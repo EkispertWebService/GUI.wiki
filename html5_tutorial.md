@@ -2,9 +2,9 @@
 
 ## 1.はじめに
 
- * **ダウンロードしたファイルの利用方法**
+ * **ファイルの利用方法**
 
- ダウンロードしたファイルを展開し、表示するサーバーへ設置してください。<br>
+ ファイルをダウンロードして表示するサーバーへ設置してください。<br>
  なお、表示するページごとにJavaScriptをインクルードする必要があります。<br>
  インクルードは下記使用例を参考に記述してください。<br>
 
@@ -22,6 +22,7 @@
  ・区間時刻表パーツ<br>
  ・列車時刻表パーツ<br> 
  ・定期払戻計算パーツ<br>
+ ・路線図パーツ<br>
 
  `<link class="css" rel="stylesheet" type="text/css" href="expCss/コンポーネント名.css">`
 
@@ -29,20 +30,6 @@
 
  スクリプト、および、CSSのエンコードはUTF-8で行っております。
  編集する場合はUTF-8対応のエディタをご利用ください。
-
- * **Flash版との違いについて**
-
- コンポーネントの一部にはHTML5の技術を利用しております。<br>
- また、マルチタッチへの対応やタップ操作への最適化を行なっている部分もありますので、一部のブラウザでのご利用はサポート対象外となります。<br>
- なお、古いブラウザ等に対応させる場合はFlash版をご利用ください。<br>
-
- | 製品   | IE6～7 | IE8  | IE9  | IE10 | IE11 | FireFox | Chrome | Safari | iOS | Android |
- | ------- | ------ | ----- | ----- | ----- | ----- | ------- | ------ | ------ | --- | ------- |
- | HTML5版 | ×    | △※1 | △※1 | ○   | ○   | ○     | ○    | ○    | ○ | ○     |
- | Flash版 | ○    | ○   | ○   | △※2 | △※2 | ○     | ○    | ○    | × | ×     |
-
- ※1 路線図は未対応<br>
- ※2 デスクトップ画面のみ対応<br>
 
  **対象環境**
 
@@ -88,26 +75,26 @@
 
  | サンプル | リンク |
  | -------- | ------ |
- | 経路探索 | http://webui.ekispert.com/doc/sample/html5/sample.html |
- | 駅の時刻表 | http://webui.ekispert.com/doc/sample/html5/stationTimeTable.html |
- | 区間の時刻表 | http://webui.ekispert.com/doc/sample/html5/sectionTimeTable.html |
- | 列車の時刻表 | http://webui.ekispert.com/doc/sample/html5/trainTimeTable.html |
- | 定期券の払い戻し計算 | http://webui.ekispert.com/doc/sample/html5/repayment.html |
- | 定期代/運賃の分割計算 | http://webui.ekispert.com/doc/sample/html5/divided.html |
- | 経路を利用した時刻表表示 | http://webui.ekispert.com/doc/sample/html5/courseTimeTable.html |
- | 回数券を利用した経路探索 | http://webui.ekispert.com/doc/sample/html5/courseCoupon.html |
- | ランドマークを利用した経路探索 | http://webui.ekispert.com/doc/sample/html5/landmarkCourse.html |
- | 駅情報の取得 | http://webui.ekispert.com/doc/sample/html5/stationInfo.html |
- | 路線情報の取得 | http://webui.ekispert.com/doc/sample/html5/railInfo.html |
- | 範囲探索 | http://webui.ekispert.com/doc/sample/html5/stationRange.html |
- | 回数券情報の表示 | http://webui.ekispert.com/doc/sample/html5/couponList.html |
- | 路線図表示サンプル | http://webui.ekispert.com/doc/sample/html5/basic.html |
- | 路線図イベント設定サンプル | http://webui.ekispert.com/doc/sample/html5/event.html |
- | 路線図駅クリック設定サンプル | http://webui.ekispert.com/doc/sample/html5/click.html |
- | 路線図サイズ調整サンプル | http://webui.ekispert.com/doc/sample/html5/table.html |
- | 路線図アプリケーションの実例サンプル | http://webui.ekispert.com/doc/sample/html5/powerful.html |
- | データバージョン取得 | http://webui.ekispert.com/doc/sample/html5/dataVersion.html |
- | JSON/XML変換 | http://webui.ekispert.com/doc/sample/html5/xmlCourse.html |
+ | 経路探索 | http://ekispertwebservice.github.io/GUI/sample/sample.html |
+ | 駅の時刻表 | http://ekispertwebservice.github.io/GUI/sample/stationTimeTable.html |
+ | 区間の時刻表 | http://ekispertwebservice.github.io/GUI/sample/sectionTimeTable.html |
+ | 列車の時刻表 | http://ekispertwebservice.github.io/GUI/sample/trainTimeTable.html |
+ | 定期券の払い戻し計算 | http://ekispertwebservice.github.io/GUI/sample/repayment.html |
+ | 定期代/運賃の分割計算 | http://ekispertwebservice.github.io/GUI/sample/divided.html |
+ | 経路を利用した時刻表表示 | http://ekispertwebservice.github.io/GUI/sample/courseTimeTable.html |
+ | 回数券を利用した経路探索 | http://ekispertwebservice.github.io/GUI/sample/courseCoupon.html |
+ | ランドマークを利用した経路探索 | http://ekispertwebservice.github.io/GUI/sample/landmarkCourse.html |
+ | 駅情報の取得 | http://ekispertwebservice.github.io/GUI/sample/stationInfo.html |
+ | 路線情報の取得 | http://ekispertwebservice.github.io/GUI/sample/railInfo.html |
+ | 範囲探索 | http://ekispertwebservice.github.io/GUI/sample/stationRange.html |
+ | 回数券情報の表示 | http://ekispertwebservice.github.io/GUI/sample/couponList.html |
+ | 路線図表示サンプル | http://ekispertwebservice.github.io/GUI/sample/basic.html |
+ | 路線図イベント設定サンプル | http://ekispertwebservice.github.io/GUI/sample/event.html |
+ | 路線図駅クリック設定サンプル | http://ekispertwebservice.github.io/GUI/sample/click.html |
+ | 路線図サイズ調整サンプル | http://ekispertwebservice.github.io/GUI/sample/table.html |
+ | 路線図アプリケーションの実例サンプル | http://ekispertwebservice.github.io/GUI/sample/powerful.html |
+ | データバージョン取得 | http://ekispertwebservice.github.io/GUI/sample/dataVersion.html |
+ | JSON/XML変換 | http://ekispertwebservice.github.io/GUI/sample/xmlCourse.html |
 
 ## 4.IE8/IE9での制限
 

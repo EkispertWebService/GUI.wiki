@@ -16,7 +16,6 @@
 		    <title>
 		    Webサービスサンプル
 		    </title>
-		    <link class="css" rel="stylesheet" type="text/css" href="sample.css">
 		    <script type="text/javascript" src="expGuiVersion.js?key=keycode" charset="UTF-8">
 		    </script>
 		    <script type="text/javascript">
