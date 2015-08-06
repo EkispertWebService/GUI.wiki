@@ -95,14 +95,3 @@
  | 路線図アプリケーションの実例サンプル | http://ekispertwebservice.github.io/GUI/sample/powerful.html |
  | データバージョン取得 | http://ekispertwebservice.github.io/GUI/sample/dataVersion.html |
  | JSON/XML変換 | http://ekispertwebservice.github.io/GUI/sample/xmlCourse.html |
-
-## 4.IE8/IE9での制限
-
- * **制限事項**
-
- IE8/IE9は標準でJSONに対応していないため、そのままでは利用することが出来ません。<br>
-
- * **回避方法**
-
- IE8/IE9の場合は"json2.js"等を利用し、JSONへの拡張を行なってください。<br>
- なお、IE10/IE11やFIrefox、Chromeは標準で対応していますので、追加は不要です。<br>
