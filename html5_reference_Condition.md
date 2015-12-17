@@ -16,7 +16,7 @@
  | dispConditionSimple() | なし | 簡易的な探索条件パーツを表示します |
  | getPriceType() | [定数](html5_reference_Value):運賃種別 | 設定した運賃種別を取得します |
  | getConditionDetail() | string | 設定した詳細探索条件データを取得します |
- | getAnswerCount() | int | 設定した運賃種別を取得します |
+ | getAnswerCount() | int | 設定した最大回答数を取得します |
  | getSortType() | [定数](html5_reference_Value):ソート種別 | 設定したソート種別を取得します |
  | setCondition([定数](html5_reference_Value):探索条件, value) | なし | 指定した探索条件に変更します |
  | setCondition(answerCount, [定数](html5_reference_Value):ソート種別, [定数](html5_reference_Value):運賃種別, condition) | なし | 指定した探索条件に変更します |
@@ -61,6 +61,7 @@
 
  | 書式 | 引数 | 説明 |
  | ---- | ---- | ---- |
+ | simpleCondition | [定数](html5_reference_Value):探索条件 | 指定した探索条件をチェックボックスで指定できるようにします。<br>なお、複数指定する場合はコロン(:)区切りで記述してください。<br>また、指定できる条件は交通手段のみとなります。 |
  | CONDITON_ANSWERCOUNT | visible:表示/hidden:非表示 | 最大回答数 |
  | CONDITON_SORTTYPE | visible:表示/hidden:非表示 | ソート種別 |
  | CONDITON_PRICETYPE | visible:表示/hidden:非表示 | 運賃種別 |

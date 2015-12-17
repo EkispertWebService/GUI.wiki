@@ -30,6 +30,7 @@
  | SEARCHTYPE_FIRSTTRAIN | 始発探索 |
  | SEARCHTYPE_LASTTRAIN | 終電探索 |
  | SEARCHTYPE_PLAIN | 平均待ち時間探索  |
+ | SEARCHTYPE_DIA | ダイヤ探索  |
 
  * **ソート種別**
 
