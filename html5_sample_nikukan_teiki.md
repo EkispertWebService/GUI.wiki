@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - サンプル
+## WebAPI Document - サンプル
 
 ## 二区間定期を調べる
 

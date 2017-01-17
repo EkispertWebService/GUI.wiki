@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - サンプル
+## WebAPI Document - サンプル
 
 ## 指定した定期券を利用する
 

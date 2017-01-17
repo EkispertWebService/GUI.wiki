@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#5
+## WebAPI Document - プラクティス#5
 
 **探索条件パーツを追加**
 

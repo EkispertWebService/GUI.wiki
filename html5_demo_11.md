@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#11
+## WebAPI Document - プラクティス#11
 
 **定期控除を行った経路の取得**
 

@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - サンプル
+## WebAPI Document - サンプル
 
 ## 基本的な探索
 

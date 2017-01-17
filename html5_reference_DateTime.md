@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - リファレンス
+# WebAPI Document - リファレンス
 
 ## 日付入力パーツ
 

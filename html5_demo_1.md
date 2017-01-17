@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#1
+## WebAPI Document - プラクティス#1
 
 **ブランクページを作成**
 

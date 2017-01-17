@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - チュートリアル
+# WebAPI Document - チュートリアル
 
  * **定期払戻計算**
 

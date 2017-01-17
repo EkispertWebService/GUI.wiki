@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#3
+## WebAPI Document - プラクティス#3
 
 **駅名入力パーツを追加**
 

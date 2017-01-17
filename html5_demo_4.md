@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#4
+## WebAPI Document - プラクティス#4
 
 **駅名入力パーツを2つに増やす**
 

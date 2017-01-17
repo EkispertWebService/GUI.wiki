@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - チュートリアル
+# WebAPI Document - チュートリアル
 
  * **探索条件**
 

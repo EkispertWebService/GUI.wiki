@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - サンプル
+## WebAPI Document - サンプル
 
 ## 保存した経路を再表示する
 

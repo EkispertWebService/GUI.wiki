@@ -1,4 +1,4 @@
-= WebAPI Document - GUIソリューション - 更新履歴 =
+= WebAPI Document - 更新履歴 =
 
 == 更新履歴 ==
 

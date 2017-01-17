@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#9
+## WebAPI Document - プラクティス#9
 
 **定期券を求めるための処理を追加**
 

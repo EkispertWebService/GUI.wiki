@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#7
+## WebAPI Document - プラクティス#7
 
 **経路探索機能を追加**
 

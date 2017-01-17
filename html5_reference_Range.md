@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - リファレンス
+# WebAPI Document - リファレンス
 
 ## 範囲探索パーツ
 

@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - ユーザーズガイド
+## WebAPI Document - ユーザーズガイド
 
 1. [チュートリアル](html5_tutorial)
 1. [リファレンス](html5_reference)

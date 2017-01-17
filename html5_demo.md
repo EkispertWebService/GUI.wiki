@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス
+## WebAPI Document - プラクティス
 
 定期券控除の経路表示を行うまでの練習ページです。
 

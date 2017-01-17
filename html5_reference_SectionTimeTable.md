@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - リファレンス
+# WebAPI Document - リファレンス
 
 ## 区間時刻表パーツ
 

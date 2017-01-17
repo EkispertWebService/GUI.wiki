@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#2
+## WebAPI Document - プラクティス#2
 
 **日付入力パーツを追加**
 

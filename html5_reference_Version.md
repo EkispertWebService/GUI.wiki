@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - リファレンス
+# WebAPI Document - リファレンス
 
 ## バージョン情報パーツ
 

@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - サンプル
+## WebAPI Document - サンプル
 
 ## 探索結果の座席種別などを変更した際に再読み込みを行う
 

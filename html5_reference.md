@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - リファレンス
+# WebAPI Document - リファレンス
 
  1. [定数](html5_reference_Value)
  1. [日付入力パーツ](html5_reference_DateTime)

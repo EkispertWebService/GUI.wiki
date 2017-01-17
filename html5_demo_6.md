@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#6
+## WebAPI Document - プラクティス#6
 
 **経路表示パーツを追加**
 

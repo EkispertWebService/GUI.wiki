@@ -1,4 +1,4 @@
-# WebAPI Document - GUIソリューション - よくある質問
+# WebAPI Document - よくある質問
 
 * **動くところを見てみたい**
 

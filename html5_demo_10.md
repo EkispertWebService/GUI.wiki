@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#10
+## WebAPI Document - プラクティス#10
 
 **定期経路の取得用にコールバック関数を追加**
 

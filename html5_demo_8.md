@@ -1,4 +1,4 @@
-## WebAPI Document - GUIソリューション - プラクティス#8
+## WebAPI Document - プラクティス#8
 
 **入力チェックを追加**
 
