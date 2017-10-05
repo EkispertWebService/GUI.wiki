@@ -58,6 +58,7 @@
  | CONDITON_TRANSFERTIME | 探索種別が平均待ち時間探索の場合は無効です。駅すぱあとの既定値:normal, 既定値より少し余裕をみる:moreMargin, 既定値より余裕をみる:mostMargin, 既定値より短い時間にする:lessMargin (デフォルトはnormal) | 乗換え時間 |
 
  * **環境設定**
+
  setConfigure関数で指定できる値です。
 
  | 書式 | 引数 | 説明 |
@@ -96,6 +97,7 @@
 ## 全パーツ共通の環境設定
 
  * **環境設定**
+
  setConfigure関数で指定できる値です。
 
  | パラメータ名 | 引数 | 説明 |
