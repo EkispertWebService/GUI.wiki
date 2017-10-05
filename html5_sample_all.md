@@ -5,6 +5,10 @@
  精算業務において必要な機能がほぼ全て揃っています。  
  簡単に全機能を使ってみたい場合に利用できます。
 
+## 動作確認
+
+ [デモを見る](http://ekispertwebservice.github.io/GUI/sample/sample_all.html)
+
 ## 利用方法
 
  * **HTML5サンプルコードのコピー**
