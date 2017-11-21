@@ -129,5 +129,5 @@
  | ------------ | ---- | ---- |
  | apiURL | 文字列(URL) | APIのURLを指定します |
  | agent | [定数](html5_reference_Value):端末種別 | 指定した端末種別向けのデザインに変更します ※端末種別の指定は指定した端末以外を制限するものではありません。 |
- | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます 例: `setConfigure("ssl": true)` |
+ | ssl | true:https通信/false:http通信 | SSL暗号化通信のオンオフを切り替えます 例: `setConfigure("ssl", true)` |
  | key | アクセスキー | アクセスキーを、URL埋め込みではなくメソッド経由で指定します |
