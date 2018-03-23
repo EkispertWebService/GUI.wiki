@@ -47,6 +47,8 @@
  | addLineMenu(menu) | なし | 路線メニューを追加します |
  | addPointMenu(menu) | なし | 駅メニューを追加します |
  | setConfigure(name, value) | なし | 環境設定変更を行います |
+ | bind(event, listener) | なし | イベントを設定します |
+ | unbind(event) | なし | イベントを解除します |
 
  * **searchInterface**
 
