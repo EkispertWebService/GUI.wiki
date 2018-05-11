@@ -46,7 +46,6 @@
  | CONDITON_TEIKIKIND | 通勤:bussiness, 学割 (高校):highSchool, 学割:university (デフォルトはbussiness) | 定期種別初期値 |
  | CONDITON_JRSEASONALRATE | 繁忙期・閑散期の季節料金を考慮する:true, 無視する:false (デフォルトはtrue) | JR季節料金 |
  | CONDITON_STUDENTDISCOUNT | 計算する:true, 計算しない:false (デフォルトはfalse) | 学割乗車券 |
- | CONDITON_INCLUDEINSURANCE | 運賃に含む:true, 運賃に含まない:false (デフォルトはtrue) | 航空保険特別料金 |
  | CONDITON_TICKETSYSTEMTYPE | 普通乗車券のみ計算する:normal, ICカード乗車券も計算する:ic (デフォルトはnormal) | 乗車券計算のシステム |
  | CONDITON_PREFERREDTICKETORDER | 乗車券計算のシステムに"ic"を設定した場合のみ有効。 指定なし:none, 普通乗車券を優先する:normal, ＩＣカード乗車券を優先する:ic, 安い乗車券を優先する:cheap (デフォルトはnone) | 優先する乗車券の順序 |
  | CONDITON_NIKUKANTEIKI | 利用 true:利用する false:利用しない（省略可 デフォルトはデフォルト値 false:利用しない） | ２区間定期(だぶるーと,JR２区間定期)の利用 |
@@ -83,7 +82,6 @@
  | CONDITON_TEIKIKIND | visible:表示/hidden:非表示 | 定期種別初期値 |
  | CONDITON_JRSEASONALRATE | visible:表示/hidden:非表示 | JR季節料金 |
  | CONDITON_STUDENTDISCOUNT | visible:表示/hidden:非表示 | 学割乗車券 |
- | CONDITON_INCLUDEINSURANCE | visible:表示/hidden:非表示 | 航空保険特別料金 |
  | CONDITON_TICKETSYSTEMTYPE | visible:表示/hidden:非表示 | 乗車券計算のシステム |
  | CONDITON_PREFERREDTICKETORDER | visible:表示/hidden:非表示 | 優先する乗車券の順序 |
  | CONDITON_NIKUKANTEIKI | visible:表示/hidden:非表示 | ２区間定期(だぶるーと,JR２区間定期)の利用 |
