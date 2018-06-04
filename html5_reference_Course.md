@@ -13,7 +13,7 @@
  | 書式 | 戻り値 | 解説 |
  | ---- | ------ | ---- |
  | dispCourse() | なし | 経路表示パーツを表示します |
- | search(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | 探索文字列で経路探索を行います |
+ | search(string [, [定数](html5_reference_Value):運賃種別 [, listener ]]) | なし | 探索文字列で経路探索を行います<br>パラメータにviaListを設定すれば[経路探索 /search/course/extreme](http://docs.ekispert.com/v1/api/search/course/extreme.html)、from/toを設定すれば[平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)での探索となります |
  | search(searchInterface [, listener ]) | なし | 探索オブジェクトで経路探索を行います |
  | changeCourse(no [, listener ]) | なし | 指定した探索結果に変更します |
  | getSerializeData() | string | 表示されている経路のシリアライズデータを取得します |
@@ -52,6 +52,10 @@
 
  * **searchInterface**
 
+setViaList()を指定すれば[経路探索 /search/course/extreme](http://docs.ekispert.com/v1/api/search/course/extreme.html)、setFrom()/setTo()を指定すれば[平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)での探索となります。
+
+[経路探索 /search/course/extreme](http://docs.ekispert.com/v1/api/search/course/extreme.html)専用関数
+
  | 書式 | 解説 |
  | ---- | ---- |
  | setViaList(string) | 駅コードや座標などのリスト設定 |
@@ -60,8 +64,6 @@
  | getFixedRailList() | FixedRailList設定値取得 |
  | setFixedRailDirectionList(string) | 固定路線の方向リスト設定 |
  | getFixedRailDirectionList() | FixedRailDirectionList設定値取得 |
- | setDate(int) | 探索日付(YYYYMMDD)設定 |
- | getDate() | Date設定値取得 |
  | setTime(int) | 探索時刻(HHMM)設定 |
  | getTime() | Time設定値取得 |
  | setSearchType(string) | 探索種別設定 |
@@ -92,6 +94,33 @@
  | getCoupon() | Coupon設定値取得 |
  | setPriceType(string) | 運賃種別設定 |
  | getPriceType() | PriceType設定値取得 |
+
+[平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)専用関数
+
+ | 書式 | 解説 |
+ | ---- | ---- |
+ | setFrom(string) | 駅コードや座標などの出発駅設定 |
+ | getFrom() | from設定値取得 |
+ | setTo(string) | 駅コードや座標などの到着駅設定 |
+ | getTo() | to設定値取得 |
+ | setVia(string) | 駅コードや座標などの経由駅設定 |
+ | getVia() | via設定値取得 |
+ | setPlane(string) | 飛行機利用可否設定 |
+ | getPlane() | plane設定値取得 |
+ | setShinkansen(string) | 新幹線利用可否設定 |
+ | getShinkansen() | shinkansen設定値取得 |
+ | setLimitedExpress(string) | 特急利用可否設定 |
+ | getLimitedExpress() | limitedExpress設定値取得 |
+ | setBus(string) | バス利用可否設定 |
+ | getBus() | bus設定値取得 |
+
+ [経路探索 /search/course/extreme](http://docs.ekispert.com/v1/api/search/course/extreme.html)、
+ [平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)の共通関数
+
+ | 書式 | 解説 |
+ | ---- | ---- |
+ | setDate(int) | 探索日付(YYYYMMDD)設定 |
+ | getDate() | Date設定値取得 |
 
  * **地点オブジェクト**
 
