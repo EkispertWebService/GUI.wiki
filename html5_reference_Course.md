@@ -94,6 +94,8 @@ setViaList()を指定すれば[経路探索 /search/course/extreme](http://docs.
  | getCoupon() | Coupon設定値取得 |
  | setPriceType(string) | 運賃種別設定 |
  | getPriceType() | PriceType設定値取得 |
+ | setAssignTeikiSerializeData(string) | 定期経路シリアライズデータ設定 |
+ | getAssignTeikiSerializeData() | AssignTeikiSerializeData設定値取得 |
 
 [平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)専用関数
 
