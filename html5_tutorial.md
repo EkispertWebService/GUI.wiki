@@ -31,23 +31,9 @@
  スクリプト、および、CSSのエンコードはUTF-8で行っております。
  編集する場合はUTF-8対応のエディタをご利用ください。
 
- **対象環境**
+ **推奨環境**
 
- | OS            | バージョン | ブラウザ    | 備考 |
- | -------------- | ---------- | ------------ | ----- |
- | Windows       | xp/Vista/7 | IE8         | 追加のライブラリ("json2.js"等)が必要です。また、表示が崩れることがあります。 |
- | Windows       | Vista/7   | IE9         | 追加のライブラリ("json2.js"等)が必要です。 |
- | Windows       | 7/8       | IE10/IE11   | |
- | Windows       | 8.1       | IE11        | |
- | MacOSX        | 10.7以降  | Safari      | 最新版のみ対応 |
- | Windows/Mac   | -         | FireFox     | 最新版のみ対応 |
- | Windows/Mac   | -         | Chrome      | 最新版のみ対応 |
- | iOS | 5.1.1以降 | Safari    |             | |
- | Android(2.x系) | 2.3.4以降 | 標準ブラウザ | 一部端末では表示が崩れることがあります |
- | Android(3.x系) | 3.1以降   | 標準ブラウザ | |
- | Android(4.x系) | 4.0       | 標準ブラウザ | 4.1以降は未対応 |
- | Android(4.x系) | 4.0以降   | Chrome      | |
- | Android(5.x系) | 5.0以降   | Chrome      | |
+ [READMEの推奨環境](https://github.com/EkispertWebService/GUI#推奨環境)をご確認ください。
 
 ## 2.基本機能
 
