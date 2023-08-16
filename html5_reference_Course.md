@@ -59,43 +59,45 @@ setViaList()を指定すれば[経路探索 /search/course/extreme](http://docs.
  | 書式 | 解説 |
  | ---- | ---- |
  | setViaList(string) | 駅コードや座標などのリスト設定 |
- | getViaList() | ViaList設定値取得 |
+ | getViaList() | viaList設定値取得 |
  | setFixedRailList(string) | 固定路線の名称リスト設定 |
- | getFixedRailList() | FixedRailList設定値取得 |
+ | getFixedRailList() | fixedRailList設定値取得 |
  | setFixedRailDirectionList(string) | 固定路線の方向リスト設定 |
- | getFixedRailDirectionList() | FixedRailDirectionList設定値取得 |
+ | getFixedRailDirectionList() | fixedRailDirectionList設定値取得 |
  | setTime(int) | 探索時刻(HHMM)設定 |
- | getTime() | Time設定値取得 |
+ | getTime() | time設定値取得 |
  | setSearchType(string) | 探索種別設定 |
- | getSearchType() | SearchType設定値取得 |
+ | getSearchType() | searchType設定値取得 |
  | setSort(string) | ソート種別設定 |
- | getSort() | Sort設定値取得 |
+ | getSort() | sort設定値取得 |
  | setAnswerCount(int) | 最大回答数設定 |
- | getAnswerCount() | AnswerCount設定値取得 |
+ | getAnswerCount() | answerCount設定値取得 |
  | setSearchCount(int) | 最大探索数設定 |
- | getSearchCount() | SearchCount設定値取得 |
+ | getSearchCount() | searchCount設定値取得 |
  | setConditionDetail(string) | 詳細探索条件データ設定 |
- | getConditionDetail() | ConditionDetail設定値取得 |
+ | getConditionDetail() | conditionDetail設定値取得 |
  | setCorporationBind(string) | 固定会社名設定 |
- | getCorporationBind() | CorporationBind設定値取得 |
+ | getCorporationBind() | corporationBind設定値取得 |
  | setInterruptCorporationList(string) | 不通会社リスト設定 |
- | getInterruptCorporationList() | InterruptCorporationList設定値取得 |
+ | getInterruptCorporationList() | interruptCorporationList設定値取得 |
  | setInterruptRailList(string) | 不通路線リスト設定 |
- | getInterruptRailList() | InterruptRailList設定値取得 |
+ | getInterruptRailList() | interruptRailList設定値取得 |
  | setResultDetail(string) | 結果に詳細情報の付加設定 |
- | getResultDetail() | ResultDetail設定値取得 |
+ | getResultDetail() | resultDetail設定値取得 |
  | setAssignRoute(string) | 定期割り当て用経路文字列設定 |
- | getAssignRoute() | AssignRoute設定値取得 |
+ | getAssignRoute() | assignRoute設定値取得 |
  | setAssignDetailRoute(string) | 定期割り当て用詳細経路文字列設定 |
- | getAssignDetailRoute() | AssignDetailRoute設定値取得 |
+ | getAssignDetailRoute() | assignDetailRoute設定値取得 |
+ | setAssignTeikiSerializeData(string) | 定期経路シリアライズデータ設定 |
+ | getAssignTeikiSerializeData() | assignTeikiSerializeData設定値取得 |
+ | setOffpeakTeikiMode(string) | オフピーク定期券利用時の計算モード設定 |
+ | getOffpeakTeikiMode() | offpeakTeikiMode設定値取得 |
  | setAssignNikukanteikiIndex(string) | 定期割り当て用二区間定期の設定 |
  | getAssignNikukanteikiIndex() | assignNikukanteikiIndex設定値取得 |
  | setCoupon(string) | 割り当て回数券詳細名称設定 |
- | getCoupon() | Coupon設定値取得 |
+ | getCoupon() | coupon設定値取得 |
  | setPriceType(string) | 運賃種別設定 |
- | getPriceType() | PriceType設定値取得 |
- | setAssignTeikiSerializeData(string) | 定期経路シリアライズデータ設定 |
- | getAssignTeikiSerializeData() | AssignTeikiSerializeData設定値取得 |
+ | getPriceType() | priceType設定値取得 |
 
 [平均待ち時間探索 /search/course/plain](http://docs.ekispert.com/v1/api/search/course/plain.html)専用関数
 
