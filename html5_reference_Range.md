@@ -12,7 +12,8 @@
 
  | 書式 | 戻り値 | 解説 |
  | ---- | ------ | ---- |
- | searchStation(stationName, upperLimit [, listener ]) | なし | 駅と移動にかかる上限値(単位:分)を指定し、範囲探索を行います |
+ | searchMultipleStation(stationName, upperMinute [, listener ]) | なし | 駅と移動にかかる上限値(単位:分)を指定し、範囲探索を行います |
+ | searchStation(stationName, upperLimit [, listener ]) | なし | 駅と移動にかかる上限値(単位:分)を指定し、範囲探索を行います<br>(非推奨。searchMultipleStationの利用を推奨。) |
  | getStationList() | string | 駅一覧をカンマ区切りで取得します  |
  | getPointObject(stationName) | object | 駅名を指定し、駅一覧から地点オブジェクトを取得します |
  | setConfigure(name, value) |  なし | 環境設定変更を行います |
