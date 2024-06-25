@@ -23,14 +23,14 @@
 		    </script>
 		    <script type="text/javascript">
 		      <!--
-		var conditonApp;
+		var conditionApp;
 		/*
 		 * パーツを初期化
 		 */
 		function init(){
 		  // 日付入力パーツ初期化
-		  conditonApp = new expGuiCondition(document.getElementById("condition"));
-		  conditonApp.dispCondition();
+		  conditionApp = new expGuiCondition(document.getElementById("condition"));
+		  conditionApp.dispCondition();
 		}
 		// -->
 		    </script>

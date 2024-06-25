@@ -18,7 +18,7 @@
 3. 定期券の金額表示に変更します。
 
 		//定期券の表示に変更
-		resultApp.search(searchWord,conditonApp.PRICE_TEIKI);
+		resultApp.search(searchWord,conditionApp.PRICE_TEIKI);
 
 **サンプル**
 
@@ -43,7 +43,7 @@
 	var dateTimeApp;// 日付入力パーツ
 	var stationApp1;// 駅名入力パーツ#1
 	var stationApp2;// 駅名入力パーツ#2
-	var conditonApp;// 探索条件パーツ
+	var conditionApp;// 探索条件パーツ
 	var resultApp;// 経路表示パーツ
 	/*
 	 * パーツを初期化
@@ -61,8 +61,8 @@
 	  stationApp2.dispStation();
 	  stationApp2.setConfigure("type",stationApp2.TYPE_TRAIN);
 	  // 探索条件パーツ初期化
-	  conditonApp = new expGuiCondition(document.getElementById("condition"));
-	  conditonApp.dispCondition();
+	  conditionApp = new expGuiCondition(document.getElementById("condition"));
+	  conditionApp.dispCondition();
 	  // 経路表示パーツ初期化
 	  resultApp = new expGuiCourse(document.getElementById("result"));
 	}
@@ -81,13 +81,13 @@
 	      searchWord += '&time='+ dateTimeApp.getTime();
 	    }
 	    // ソート
-	    searchWord += '&sort='+ conditonApp.getSortType();
+	    searchWord += '&sort='+ conditionApp.getSortType();
 	    // 探索結果数
-	    searchWord += '&answerCount='+ conditonApp.getAnswerCount();
+	    searchWord += '&answerCount='+ conditionApp.getAnswerCount();
 	    // 探索条件
-	    searchWord += '&conditionDetail='+ conditonApp.getConditionDetail();
+	    searchWord += '&conditionDetail='+ conditionApp.getConditionDetail();
 	    //定期券の表示に変更
-	    resultApp.search(searchWord,conditonApp.PRICE_TEIKI);
+	    resultApp.search(searchWord,conditionApp.PRICE_TEIKI);
 	  }
 	}
 

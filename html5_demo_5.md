@@ -13,13 +13,13 @@
 
 2. パーツのグローバル変数を追加します。
 
-		var conditonApp;// 探索条件パーツ
+		var conditionApp;// 探索条件パーツ
 
 3. 初期化用のスクリプトを追加します。
 
 		// 探索条件パーツ初期化
-		conditonApp = new expGuiCondition(document.getElementById("condition"));
-		conditonApp.dispCondition();
+		conditionApp = new expGuiCondition(document.getElementById("condition"));
+		conditionApp.dispCondition();
 
 4. HTMLに探索条件パーツを表示するdivタグを追加します。
 
@@ -46,7 +46,7 @@
 	var dateTimeApp;// 日付入力パーツ
 	var stationApp1;// 駅名入力パーツ#1
 	var stationApp2;// 駅名入力パーツ#2
-	var conditonApp;// 探索条件パーツ
+	var conditionApp;// 探索条件パーツ
 	/*
 	 * パーツを初期化
 	 */
@@ -61,8 +61,8 @@
 	  stationApp2 = new expGuiStation(document.getElementById("station2"));
 	  stationApp2.dispStation();
 	  // 探索条件パーツ初期化
-	  conditonApp = new expGuiCondition(document.getElementById("condition"));
-	  conditonApp.dispCondition();
+	  conditionApp = new expGuiCondition(document.getElementById("condition"));
+	  conditionApp.dispCondition();
 	}
 	// -->
 	    </script>

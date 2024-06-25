@@ -39,7 +39,7 @@
 	var dateTimeApp;// 日付入力パーツ
 	var stationApp1;// 駅名入力パーツ#1
 	var stationApp2;// 駅名入力パーツ#2
-	var conditonApp;// 探索条件パーツ
+	var conditionApp;// 探索条件パーツ
 	var resultApp;// 経路表示パーツ
 	/*
 	 * パーツを初期化
@@ -55,8 +55,8 @@
 	  stationApp2 = new expGuiStation(document.getElementById("station2"));
 	  stationApp2.dispStation();
 	  // 探索条件パーツ初期化
-	  conditonApp = new expGuiCondition(document.getElementById("condition"));
-	  conditonApp.dispCondition();
+	  conditionApp = new expGuiCondition(document.getElementById("condition"));
+	  conditionApp.dispCondition();
 	  // 経路表示パーツ初期化
 	  resultApp = new expGuiCourse(document.getElementById("result"));
 	}
@@ -75,15 +75,15 @@
 	      searchWord += '&time='+ dateTimeApp.getTime();
 	    }
 	    // ソート
-	    searchWord += '&sort='+ conditonApp.getSortType();
+	    searchWord += '&sort='+ conditionApp.getSortType();
 	    // 探索結果数
-	    searchWord += '&answerCount='+ conditonApp.getAnswerCount();
+	    searchWord += '&answerCount='+ conditionApp.getAnswerCount();
 	    // 探索条件
-	    searchWord += '&conditionDetail='+ conditonApp.getConditionDetail();
+	    searchWord += '&conditionDetail='+ conditionApp.getConditionDetail();
 	    // 定期券情報をセットする
 	    searchWord += '&assignDetailRoute='+ document.getElementById("passRoute").value;
 	    // 探索を実行
-	    resultApp.search(searchWord,conditonApp.getPriceType());
+	    resultApp.search(searchWord,conditionApp.getPriceType());
 	  }
 	}
 
